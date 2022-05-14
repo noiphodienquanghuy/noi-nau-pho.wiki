@@ -11,8 +11,10 @@ Trụng bún phở
 Dung tích của nồi chứa được 30 lít nước, bạn có thể sử dụng để trần bún phở, nhúng thịt, trần rau cho khách một cách dễ dàng. 
 Đun sôi nước nhanh chóng
 Khi bạn sử dụng đồng thời cả 2 thanh nhiệt với tổng công suất 4Kw đun sôi 30l bạn chỉ tốn thời gian là 30 - 25 phút. Nếu như sử dụng bếp than, gas bạn sẽ phải mất 1h để nấu. 
+
 ![nồi nấu phở ](https://upanh.org/image/2KZzwkhttps://upanh.org/image/2KZNR1)
 Hầm xương nấu nước dùng
+
 Công năng chính của nồi phở điện 30 lít là để hầm xương nấu nước dùng, nước lèo. Với dung tích 30l bạn có thể thu được 17 lít nước dùng làm được khoảng 40 bát phở. 
 Nồi phở 30l đa năng 
 3/ Nồi điện nấu phở 30l phù hợp với mô hình kinh doanh nào?
