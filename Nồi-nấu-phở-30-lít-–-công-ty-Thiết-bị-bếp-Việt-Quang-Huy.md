@@ -5,7 +5,7 @@ Bệ nồi phở 30 lít
 Bệ nồi chế biến phở là bộ phận được cải tiến mới trong nước. Bệ đỡ chắc chắn làm bằng inox 304 không bị han gỉ hay oxi hóa khi tiếp xúc với môi trường. 
 Chân nồi phở điện bằng inox chắc chắn
 Nồi nấu phở 30 lít được thiết kế chân nồi chắc chắn, kèm miếng đệm cao su giúp cố định vị trí của nồi, giảm ma sát, chống trơn trượt với nền nhà. 
-Lợi ích khi sử dụng nồi nấu phở bằng điện 30l
+Lợi ích khi sử dụng
 [nồi nấu phở bằng điện](https://noiphoquanghuy.vn/noi-nau-pho.html) có 3 chức năng chính là  nấu nước lèo, ninh hầm xương, trần bánh...Tùy vào mục đích và nhu cầu sử dụng của mỗi cửa hàng  sao cho đạt hiệu quả cao nhất. 
 Trụng bún phở
 Dung tích của nồi chứa được 30 lít nước, bạn có thể sử dụng để trần bún phở, nhúng thịt, trần rau cho khách một cách dễ dàng. 
